@@ -4,7 +4,7 @@
 
 I'm a final-year **Computer Science with Artificial Intelligence** student at the **University of Nottingham**, a former Technology Solutions Intern at **NBCUniversal**, and an incoming Software Engineer at **Capital One**.
 
-I like building software people can use straight away, particularly in fintech, education and sustainable AI. I’m interested in software architecture, automated testing and open-source development.
+I love solving problems and building software that has an impact, particularly in AI, fintech and sustainability. Coding gives me a real sense of satisfaction and gratitude, and I'm always finding ways to learn more.
 
 ---
 
